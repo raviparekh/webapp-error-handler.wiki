@@ -23,6 +23,6 @@ If there is a need to change the default logging level or add more specific beha
 This logging service should implement a required interface (LoggingServiceInterface).
 
     class UserDefinedLoggingService(LoggingServiceInterface):
-        pass
+       ......
 
 
